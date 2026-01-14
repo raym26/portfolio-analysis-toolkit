@@ -1,0 +1,67 @@
+# Sensitive data - DO NOT COMMIT
+.env
+*.env
+data/my_broker_export.csv
+data/my_portfolio_historical.csv
+
+# Retirement analysis files (not included in this repo)
+analyze_my_broker_export.py
+RETIREMENT_PORTFOLIO_GUIDE.md
+my_retirement_portfolio_report.md
+
+# Generated outputs (user-specific)
+data/portfolio.csv
+data/portfolio_with_analysis.csv
+data/rebalancing_recommendations.csv
+portfolio_analysis.md
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Archives (optional - keep if you want monthly snapshots in repo)
+archive/
+
+# Logs
+*.log
+
+# Keep sample/example data
+!example_broker_export.csv
+!data/portfolio_holdings.csv
+!data/portfolio_summary.csv
